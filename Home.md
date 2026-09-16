@@ -1,1 +1,1 @@
-Este trabalho contém como elemento humano Miguel Varela, Nycolle Diaz, Enzo Salgado, Diogo Marques e como Teamleader, João Sousa. 
+Este trabalho contém como recursos humanos Miguel Varela, Nycolle Diaz, Enzo Salgado, Diogo Marques e como Teamleader, João Sousa. 
